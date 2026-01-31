@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lazyfill</title>
+
+  <style>
+    body {
+      margin: 0px;
+      padding: 12px;
+      width: 400px;
+      min-height: 500px;
+      font-family: system-ui, sans-serif;
+    }
+    input { width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box; }
+    .row { display: flex; gap: 8px; margin-top: 12px; }
+    button { flex: 1; padding: 10px; cursor: pointer; }
+    #status { margin-top: 8px; font-size: 12px; opacity: 0.85; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+  </style>
+</head>
+
+<body>
+  <h1>fill out times in 24 hour format</h1>
+
+  <h3>payroll number</h3>
+  <input id="payrollNumber" type="text" />
+
+  <h3>first name</h3>
+  <input id="firstName" type="text" />
+
+  <h3>last name</h3>
+  <input id="lastName" type="text" />
+
+  <h2>Week 1</h2>
+  <h3>monday in</h3><input id="w1MonIn" type="text" />
+  <h3>monday out</h3><input id="w1MonOut" type="text" />
+  <h3>tuesday in</h3><input id="w1TueIn" type="text" />
+  <h3>tuesday out</h3><input id="w1TueOut" type="text" />
+  <h3>wednesday in</h3><input id="w1WedIn" type="text" />
+  <h3>wednesday out</h3><input id="w1WedOut" type="text" />
+  <h3>thursday in</h3><input id="w1ThuIn" type="text" />
+  <h3>thursday out</h3><input id="w1ThuOut" type="text" />
+  <h3>friday in</h3><input id="w1FriIn" type="text" />
+  <h3>friday out</h3><input id="w1FriOut" type="text" />
+
+  <div class="row" style="align-items:center; gap:10px;">
+    <input id="w2SameAsW1" type="checkbox" style="width:auto; margin:0;" />
+    <label for="w2SameAsW1" style="user-select:none;">
+      Same as week 1
+    </label>
+  </div>
+
+  <h2>Week 2</h2>
+  <h3>monday in</h3><input id="w2MonIn" type="text" />
+  <h3>monday out</h3><input id="w2MonOut" type="text" />
+  <h3>tuesday in</h3><input id="w2TueIn" type="text" />
+  <h3>tuesday out</h3><input id="w2TueOut" type="text" />
+  <h3>wednesday in</h3><input id="w2WedIn" type="text" />
+  <h3>wednesday out</h3><input id="w2WedOut" type="text" />
+  <h3>thursday in</h3><input id="w2ThuIn" type="text" />
+  <h3>thursday out</h3><input id="w2ThuOut" type="text" />
+  <h3>friday in</h3><input id="w2FriIn" type="text" />
+  <h3>friday out</h3><input id="w2FriOut" type="text" />
+
+  <div class="row">
+    <button id="saveBtn">Save</button>
+    <button id="autofillBtn" disabled>Autofill</button>
+  </div>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
